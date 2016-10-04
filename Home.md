@@ -1,4 +1,14 @@
 # Mis diseños en 2D
 
-TODO
+## Autor
+
+[Juan González Gómez](https://github.com/Obijuan) (Obijuan)
+
+## Licencia
+
+![](https://github.com/Obijuan/my2Ddesigns/raw/master/wiki/attribution-share-alike-creative-commons-license.png)  
+[Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
+
+## Noticias
+*  **08/Sep/2016**: Pieza para la teselación de Penrose
 
