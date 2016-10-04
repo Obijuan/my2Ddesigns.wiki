@@ -14,5 +14,5 @@
 [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
 
 ## Noticias
-*  **08/Sep/2016**: Pieza para la teselación de Penrose
+*  **15/Sep/2016**: Logo del patrimonio tecnológico de la humanidad
 
