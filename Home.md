@@ -1,5 +1,9 @@
 # Mis diseños en 2D
 
+| [Logo Patrimonio Tecnológico humanidad](https://github.com/Obijuan/my2Ddesigns/tree/master/2016-09-14-World-technological-heritage-logo)       |   |    
+|------------|----------|
+|[[https://github.com/Obijuan/my2Ddesigns/raw/master/2016-09-14-World-technological-heritage-logo/wth-logo.png|width=300px]] | 
+
 ## Autor
 
 [Juan González Gómez](https://github.com/Obijuan) (Obijuan)
